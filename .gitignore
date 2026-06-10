@@ -1,0 +1,31 @@
+# Environment variables
+.env
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Input / Seeded files (Lists of IPs, hashes, domains)
+ips*.txt
+domains*.txt
+falcon/ips_hashes/*
+!falcon/ips_hashes/.gitkeep
+!falcon/ips_hashes/README.md
+
+# Generated Reports & Output Data
+*.csv
+abuse_report*.txt
+dns_results*.txt
+nslookup_results*.txt
+other_report*.txt
+hashes_report*.txt
+vulners_report*.txt
+exploitable_cves.txt
+results.txt
+falcon/result/
+UNC/greenbone/
+UNC/internal/
+"UNOC/UNOC reports/"
+july/*.txt
